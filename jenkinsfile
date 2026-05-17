@@ -3,28 +3,24 @@ pipeline {
 
     stages {
 
-        stage('Clone') {
-            steps {
-                echo 'Cloning repository'
-            }
-        }
-
         stage('Build') {
             steps {
-                bat 'dir'
+                bat 'echo Building Application...'
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Testing application'
+                bat 'echo Running Tests...'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deploying application'
+                bat 'echo Deploying Application...'
             }
         }
+
     }
 }
+
